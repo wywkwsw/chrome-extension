@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "智能网页提炼助手",
+  "version": "1.2.0",
+  "description": "提取当前网页内容，使用AI进行提炼和总结。",
+  "permissions": [
+    "storage",
+    "activeTab",
+    "scripting",
+    "clipboardWrite"
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "options_page": "options.html"
+}
